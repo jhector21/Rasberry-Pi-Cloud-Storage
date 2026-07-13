@@ -1,0 +1,17 @@
+NAME         SIZE FSTYPE MOUNTPOINTS
+loop0          2G swap   
+sda         57.8G        
+└─sda1      57.8G ext4   /srv/dev-disk-by-uuid-REDACTED UUID
+mmcblk0     29.2G        
+├─mmcblk0p1  512M vfat   /boot/firmware
+└─mmcblk0p2 28.6G ext4   /run/omv-writecache/var_tmp/lower
+                         /run/omv-writecache/var_log/lower
+                         /run/omv-writecache/var_lib_monit/lower
+                         /run/omv-writecache/var_lib_rrdcached/lower
+                         /run/omv-writecache/var_lib_openmediavault_rrd/lower
+                         /run/omv-writecache/var_lib_dpkg_updates/lower
+                         /run/omv-writecache/var_lib_apt_lists/lower
+                         /run/omv-writecache/var_cache_samba/lower
+                         /run/omv-writecache/var_cache_apt_archives/lower
+                         /
+zram0          2G swap   [SWAP]

@@ -1,0 +1,17 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                   # SSH
+80/tcp                     ALLOW IN    192.168.1.100             # OMV HTTP
+443/tcp                    ALLOW IN    192.168.1.100             # OMV HTTPS
+445/tcp                    ALLOW IN    192.168.1.100             # SMB
+139/tcp                    ALLOW IN    192.168.1.100             # SMB Legacy
+137/udp                    ALLOW IN    192.168.1.100             # NetBIOS
+138/udp                    ALLOW IN    192.168.1.100             # NetBIOS
+32400/tcp                  ALLOW IN    192.168.1.100             # Plex
+22/tcp (v6)                ALLOW IN    Anywhere (v6)              # SSH
+

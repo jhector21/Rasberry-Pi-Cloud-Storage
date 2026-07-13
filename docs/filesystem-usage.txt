@@ -1,0 +1,25 @@
+Filesystem     Type      Size  Used Avail Use% Mounted on
+udev           devtmpfs  2.0G     0  2.0G   0% /dev
+tmpfs          tmpfs     810M  9.3M  801M   2% /run
+/dev/mmcblk0p2 ext4       29G   16G   12G  56% /
+tmpfs          tmpfs     2.0G   16K  2.0G   1% /dev/shm
+tmpfs          tmpfs     5.0M   48K  5.0M   1% /run/lock
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+tmpfs          tmpfs     2.0G     0  2.0G   0% /tmp
+/dev/mmcblk0p1 vfat      505M   72M  434M  15% /boot/firmware
+tmpfs          tmpfs    1013M  576M  438M  57% /run/omv-writecache
+overlay        overlay  1013M  576M  438M  57% /var/cache/apt/archives
+overlay        overlay  1013M  576M  438M  57% /var/cache/samba
+overlay        overlay  1013M  576M  438M  57% /var/lib/apt/lists
+overlay        overlay  1013M  576M  438M  57% /var/lib/dpkg/updates
+overlay        overlay  1013M  576M  438M  57% /var/lib/openmediavault/rrd
+overlay        overlay  1013M  576M  438M  57% /var/lib/rrdcached
+overlay        overlay  1013M  576M  438M  57% /var/lib/monit
+overlay        overlay  1013M  576M  438M  57% /var/log
+overlay        overlay  1013M  576M  438M  57% /var/tmp
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/sda1      ext4       57G   12G   45G  21% /srv/dev-disk-by-uuid-REDACTED UUID
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs          tmpfs     1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA10.service
+tmpfs          tmpfs     405M   32K  405M   1% /run/user/1000

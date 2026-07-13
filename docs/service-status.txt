@@ -1,0 +1,15 @@
+OpenMediaVault and NAS Service Status
+====================================
+
+OpenMediaVault:
+ii  openmediavault                       8.1.1-1                              all          openmediavault - The open network attached storage solution
+ii  openmediavault-keyring               1.0.2-2                              all          GnuPG archive keys of the openmediavault archive
+ii  openmediavault-omvextrasorg          8.0.2                                all          OMV-Extras.org Package Repositories for OpenMediaVault
+ii  openmediavault-salt                  8.0                                  arm64        Extra Python packages required by Salt on openmediavault
+ii  openmediavault-writecache            8.2.1                                all          openmediavault plugin to reduce OS writes using tmpfs+overlayfs
+
+SMB Service:
+active
+
+SSH Service:
+active

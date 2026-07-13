@@ -1,0 +1,36 @@
+# Global parameters
+[global]
+	disable netbios = Yes
+	disable spoolss = Yes
+	dns proxy = No
+	load printers = No
+	log file = /var/log/samba/log.%m
+	logging = syslog
+	max log size = 1000
+	multicast dns register = No
+	pam password change = Yes
+	panic action = /usr/share/samba/panic-action %d
+	passwd chat = *Enter\snew\s*\spassword:* %n\n *Retype\snew\s*\spassword:* %n\n *password\supdated\ssuccessfully* .
+	passwd program = /usr/bin/passwd %u
+	printcap name = /dev/null
+	server string = %h server
+	socket options = TCP_NODELAY IPTOS_LOWDELAY
+	fruit:nfs_aces = no
+	fruit:copyfile = yes
+	fruit:aapl = yes
+	idmap config * : backend = tdb
+	create mask = 0777
+	directory mask = 0777
+	printing = bsd
+	use sendfile = Yes
+
+
+[durpsNAS]
+	create mask = 0664
+	directory mask = 0775
+	force create mode = 0664
+	force directory mode = 0775
+	hide special files = Yes
+	path = /srv/dev-disk-by-uuid-UUID REDACTED/durpsNAS/
+	read only = No
+	store dos attributes = No

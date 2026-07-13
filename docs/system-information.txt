@@ -1,0 +1,14 @@
+Raspberry Pi NAS System Information
+==================================
+
+Operating System:
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+
+Kernel:
+6.18.33+rpt-rpi-2712
+
+Architecture:
+aarch64
+
+Raspberry Pi Model:
+Raspberry Pi 5 Model B Rev 1.0

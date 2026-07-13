@@ -1,0 +1,5 @@
+/srv/dev-disk-by-uuid-REDACTED
+/srv/dev-disk-by-uuid-REDACTED/photos
+/srv/dev-disk-by-uuid-REDACTED/videos
+/srv/dev-disk-by-uuid-REDACTED/documents
+/srv/dev-disk-by-uuid-REDACTED/backups
